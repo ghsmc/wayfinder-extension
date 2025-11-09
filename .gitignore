@@ -1,0 +1,30 @@
+# Node modules (if added later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build files (if build process is added)
+dist/
+build/
+*.zip
+
+# Extension package files
+*.crx
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
